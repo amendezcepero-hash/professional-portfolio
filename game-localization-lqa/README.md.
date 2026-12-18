@@ -1,0 +1,62 @@
+Game Localization & Linguistic Quality Assurance (LQA)
+
+Project Overview
+
+This project demonstrates practical skills in English-to-Latin American Spanish video game localization and linguistic quality assurance.
+
+The objective is to produce natural, accurate, consistent, and context-appropriate translations while identifying linguistic errors that could affect the player experience.
+
+Language Pair
+
+- Source language: English
+- Target language: Latin American Spanish
+
+Sample 1 — Fantasy Dialogue
+
+Original:
+
+"My lord, the northern gates are broken. The enemy has entered the kingdom. We cannot hold them much longer."
+
+Localized Version:
+
+"Mi señor, las puertas del norte han sido derribadas. El enemigo ha penetrado en el reino. No podremos contenerlos por mucho más tiempo."
+
+Quality Notes:
+
+- Preserves the original meaning.
+- Maintains a medieval fantasy tone.
+- Uses natural Spanish phrasing.
+- Preserves the urgency of the dialogue.
+
+Sample 2 — Quest Interface
+
+English| Latin American Spanish
+Quest Updated| Misión actualizada
+The Forgotten Shrine| El santuario olvidado
+Retrieve the sacred relic before midnight| Recupera la reliquia sagrada antes de la medianoche
+Your inventory is full| Tu inventario está lleno
+
+Sample 3 — Linguistic Error Detection
+
+Source meaning: The king ordered the guards to protect the princess.
+
+Incorrect translation: El rey ordenó a los guardias abandonar a la princesa.
+
+Corrected translation: El rey ordenó a los guardias proteger a la princesa.
+
+Issue: Meaning reversal caused by an incorrect verb choice.
+
+Severity: Critical — the translation reverses the original instruction.
+
+Quality Assurance Checklist
+
+- [x] Meaning accuracy
+- [x] Grammar and spelling
+- [x] Natural Spanish phrasing
+- [x] Fantasy terminology consistency
+- [x] Context and tone
+- [x] Identification of meaning-changing errors
+
+Project Status
+
+Independent practice project. Created for professional portfolio demonstration, not paid client work.
