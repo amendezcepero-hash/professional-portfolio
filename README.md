@@ -1,54 +1,57 @@
-Alejandro Méndez
 
-Junior AI Data Annotator | Spanish Language Reviewer | Game Localization & LQA
+# Alejandro Méndez
+
+### Junior AI Data Annotator | Spanish Language Reviewer | Game Localization & LQA
 
 Welcome to my professional portfolio!
 
-I am a native Spanish speaker focused on developing professional skills in AI data annotation, language quality assurance, video game localization, and data management.
+I am a native Spanish speaker with practical skills in language review, AI response evaluation, data entry, and administrative support.
 
-I enjoy analyzing written content, identifying errors, checking consistency, and improving the accuracy and quality of information.
+I am developing my professional skills through independent projects and practical exercises.
 
-Professional Skills
+## Professional Skills
 
-- Spanish proofreading and language review
+- Spanish proofreading and grammar review
 - English-to-Spanish translation
-- Video game localization fundamentals
-- Linguistic Quality Assurance (LQA)
+- Video game localization and linguistic quality assurance (LQA)
 - AI-generated content evaluation
-- Error identification and reporting
-- Data entry and information management
-- Microsoft Excel and Google Sheets
-- Microsoft Word and Google Docs
-- Online research and documentation
+- Data entry and spreadsheet organization
+- Microsoft Excel and Word
+- Web research and information verification
+- Customer support
 
-Portfolio Projects
+## Portfolio Projects
 
-1. Game Localization & LQA
+### 1. Game Localization & LQA
+Practical examples of English-to-Latin American Spanish translation, terminology consistency, and linguistic error detection.
 
-Translation samples, terminology checks, linguistic error detection, and sample quality assurance reports.
+[View Project](game-localization-lqa/README.md)
 
-2. AI Data Evaluation
+### 2. AI Data Evaluation
+Examples of AI response assessment, factual accuracy checks, instruction following, and quality evaluation.
 
-Practice projects involving response evaluation, accuracy checks, relevance assessment, and error identification.
+[View Project](ai-data-evaluation/README.md)
 
-3. Excel & Data Entry
+### 3. Excel & Data Entry
+Examples of spreadsheet organization, basic formulas, data validation, and sales reporting.
 
-Spreadsheet organization, data validation, basic formulas, and accuracy exercises.
+[View Project](excel-data-entry/README.md)
 
-Languages
+## Languages
 
 - Spanish: Native
 - English: Basic
 
-Education
+## Education
 
-Medical studies — In progress.
+Medical Studies — In Progress
 
-Contact
+## Contact
 
-- LinkedIn: "Alejandro Méndez" (https://www.linkedin.com/in/alejandro-daniel-méndez-cepero-5b65a244b/)
 - Email: amendezcepero@gmail.com
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/alejandro-daniel-méndez-cepero-5b65a244b/)
 
----
+## Important Note
 
-This portfolio contains independent practice projects created for professional development. It does not represent paid client work.
+All projects presented here are independent practice projects created to demonstrate professional skills. They are not paid client work.
+
